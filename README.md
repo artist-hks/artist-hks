@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DCEBF8,35:E5E7FC,70:E2F1CF,100:FCE4DB&height=140&section=header&text=Hemant%20Sharma&fontSize=44&fontColor=111318&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Full-Stack%20Product%20Builder%20%E2%80%A2%20Jaipur%2C%20India&descSize=16&descAlignY=62&animation=fadeIn" width="100%" alt="Hemant Sharma Header" />
 
 <a href="https://artist-hks.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=20&duration=2600&pause=900&color=1677F2&center=true&vCenter=true&width=720&lines=Building+Colleqo+%E2%80%94+The+Modern+Campus+Operating+System;AI%2FML+%26+LLM+Systems+%E2%80%A2+Edge-Native+Full-Stack+Apps;I+design+before+I+code.+Always." alt="Hemant Sharma Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=20&duration=2600&pause=900&color=1677F2&center=true&vCenter=true&width=720&lines=AI%2FML+%26+LLM+Systems+%E2%80%A2+End-to-End+Product+Builder;Full-Stack+Engineering+with+Python%2C+FastAPI%2C+React+%26+TypeScript;I+design+before+I+code.+Always." alt="Hemant Sharma Typing" />
 </a>
 
 <p>
@@ -20,7 +20,7 @@
 
 ### 👋 About Me
 
-- 🔭 Currently building [**Colleqo**](https://github.com/artist-hks/Colleqo) — an edge-native multi-tenant Campus OS (`Cloudflare Workers + D1`, **60fps Obsidian Campus Brain**, **Neuro-Map Flow Studio**, **1-Click Smart Timetable**, & **`Hey Cleo`** AI).
+- 🔭 Building **AI-powered applications**, **intelligent backend systems**, and **end-to-end products** using Python, FastAPI, React, and TypeScript.
 - 🧠 Focused on **AI/ML**, **LLM Systems**, **System Architecture**, and **End-to-End Product Design**.
 - 🎓 **B.Tech Computer Science & Engineering** · Jaipur, India (`I design before I code. Always.`)
 
@@ -30,15 +30,7 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🏫 <a href="https://github.com/artist-hks/Colleqo">Colleqo — Campus OS</a></h3>
-      <p>Multi-tenant College Operating System on Cloudflare Workers + D1 with <b>60fps Obsidian Campus Brain</b>, <b>Neuro-Map Flow Studio</b>, <b>1-Click CSP Timetables</b>, <b>Anti-Proxy QR + 2-Hr Labs</b>, Razorpay fees &amp; <b>Cleo AI</b>.</p>
-      <p>
-        <a href="https://campusos.pages.dev"><img src="https://img.shields.io/badge/Live_Demo-campusos.pages.dev-1677F2?style=flat-square" alt="Colleqo Live" /></a>
-        <img src="https://img.shields.io/badge/Cloudflare_D1-Hono_v4-F38020?style=flat-square" alt="Cloudflare" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>⚖️ <a href="https://github.com/artist-hks/LegalLens">LegalLens</a></h3>
       <p>Client-side contract risk analyzer for Indian SMEs with automated clause detection, risk scoring, and plain-language English &amp; Hindi summaries.</p>
       <p>
@@ -46,9 +38,7 @@
         <img src="https://img.shields.io/badge/NLP-Legal_Tech-111318?style=flat-square" alt="Legal Tech" />
       </p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>📈 <a href="https://github.com/artist-hks/SentimentStock">SentimentStock</a></h3>
       <p>NSE/BSE market analytics dashboard combining stock trend prediction with <b>Hinglish NLP sentiment analysis</b> and interactive visualizations.</p>
       <p>
@@ -56,7 +46,7 @@
         <img src="https://img.shields.io/badge/FinTech-Hinglish_NLP-C2410C?style=flat-square" alt="Hinglish NLP" />
       </p>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>🧪 <a href="https://github.com/artist-hks/Machine-Learning-Lab">Machine Learning Lab</a></h3>
       <p>13 hands-on ML experiments covering regression, classification, clustering, dimensionality reduction, and production model deployment.</p>
       <p>
